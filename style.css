@@ -1,0 +1,20 @@
+.quote-translator-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#quote_translator_btn.quote-translator-hidden,
+.quote-translator-hidden {
+    display: none;
+}
+
+.quote-translator-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.quote-translator-status {
+    opacity: 0.7;
+}

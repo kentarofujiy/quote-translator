@@ -1,0 +1,58 @@
+<div id="quote_translator_container" class="quote-translator-settings extension_container">
+    <div class="inline-drawer">
+        <div class="inline-drawer-toggle inline-drawer-header">
+            <b>Quote Translator</b>
+            <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+        </div>
+        <div class="inline-drawer-content">
+            <div class="quote-translator-stack">
+
+                <label class="checkbox_label" for="quote_translator_enabled">
+                    <input id="quote_translator_enabled" type="checkbox" />
+                    <span>Enable Quote Translator</span>
+                </label>
+
+                <label for="quote_translator_backend">Backend</label>
+                <select id="quote_translator_backend" class="text_pole">
+                    <option value="nanogpt">NanoGPT</option>
+                    <option value="ollama">Ollama (local)</option>
+                </select>
+
+                <div id="quote_translator_nanogpt_fields">
+                    <label for="quote_translator_nanogpt_model">NanoGPT model</label>
+                    <input id="quote_translator_nanogpt_model" class="text_pole" type="text" placeholder="zai-org/glm-5.1" />
+                    <small>Set your NanoGPT API key in API Connections before using this backend.</small>
+                </div>
+
+                <div id="quote_translator_ollama_fields">
+                    <label for="quote_translator_ollama_endpoint">Ollama endpoint</label>
+                    <input id="quote_translator_ollama_endpoint" class="text_pole" type="text" placeholder="http://localhost:11434" />
+                    <label for="quote_translator_ollama_model">Ollama model</label>
+                    <input id="quote_translator_ollama_model" class="text_pole" type="text" placeholder="llama3" />
+                </div>
+
+                <label for="quote_translator_target_language">Target language</label>
+                <input id="quote_translator_target_language" class="text_pole" type="text" placeholder="Portuguese (Brazil)" />
+
+                <label class="quote-translator-field">
+                    <span>Temperature</span>
+                    <input id="quote_translator_temperature" class="neo-range-slider" type="range" min="0" max="2" step="0.05" />
+                    <small id="quote_translator_temperature_value"></small>
+                </label>
+
+                <label class="quote-translator-field">
+                    <span>Max tokens</span>
+                    <input id="quote_translator_max_tokens" class="neo-range-slider" type="range" min="16" max="4000" step="16" />
+                    <small id="quote_translator_max_tokens_value"></small>
+                </label>
+
+                <label for="quote_translator_prompt_template">Prompt template</label>
+                <textarea id="quote_translator_prompt_template" class="text_pole" rows="10"
+                    placeholder="Use {TEXT} for the segment to translate and {TARGET_LANGUAGE} for the target language."></textarea>
+
+                <small id="quote_translator_status" class="quote-translator-status">Idle</small>
+
+            </div>
+        </div>
+    </div>
+</div>
